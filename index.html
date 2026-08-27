@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#03090c" />
+    <title>TradeOS Mission Control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="ambient"></div>
+    <main class="app-shell">
+      <header class="topbar">
+        <button class="icon-button" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <div class="brand">
+          <h1>MISSION <strong>CONTROL</strong></h1>
+          <p>TRADEOS COMMAND CENTER</p>
+        </div>
+        <button class="icon-button bell" aria-label="Notifications">
+          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><b>2</b>
+        </button>
+      </header>
+
+      <section class="progress-card panel">
+        <div class="eyebrow"><i></i> ACCOUNT PROGRESS</div>
+        <div class="goal"><span>25K</span><em>→</em><strong>26,250</strong></div>
+        <div class="progress-wrap">
+          <div class="progress-bar"><span style="width:72%"></span><div class="marker">$25,430</div></div>
+          <div class="progress-labels"><span><b>$25,000</b><small>START</small></span><span class="remaining"><b>$820 TO GO</b><small>3.29% OF THE WAY THERE</small></span><span><b>$26,250</b><small>TARGET</small></span></div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Trading account metrics">
+        <article class="metric green panel"><div class="metric-title"><span class="round">$</span> ACCOUNT BALANCE</div><div class="metric-row"><strong>$25,430.00</strong><svg class="spark" viewBox="0 0 150 50"><polyline points="0,43 14,37 25,40 37,31 48,35 62,22 73,27 84,19 96,27 108,17 121,20 135,9 150,13"/></svg></div><footer><span>TODAY'S CHANGE</span><b>+$530.00</b></footer></article>
+        <article class="metric blue panel"><div class="metric-title"><span class="round">◎</span> GOAL REMAINING</div><div class="metric-row"><strong>$820.00</strong><svg class="spark" viewBox="0 0 150 50"><polyline points="0,45 15,42 28,38 42,31 54,34 67,25 81,19 95,25 109,15 122,9 136,12 150,4"/></svg></div><footer><b>3.29%</b></footer></article>
+        <article class="metric purple panel"><div class="metric-title"><span class="round">⬡</span> FLOOR (MAX LOSS)</div><div class="metric-row"><strong>$23,000.00</strong><svg class="spark" viewBox="0 0 150 50"><polyline points="0,45 15,40 28,43 41,33 55,36 68,26 81,30 95,20 108,25 122,14 136,18 150,7"/></svg></div><footer><span>DISTANCE FROM FLOOR</span><b>$2,430.00</b></footer></article>
+        <article class="metric green panel"><div class="metric-title"><span class="round">↗</span> TODAY'S P&amp;L</div><div class="metric-row"><strong>+$530.00</strong><svg class="spark" viewBox="0 0 150 50"><polyline points="0,45 15,43 27,37 40,40 54,32 68,29 82,18 95,26 109,16 122,5 136,12 150,2"/></svg></div><footer><b>2.13%</b></footer></article>
+        <article class="metric red panel"><div class="metric-title"><span class="round">✋</span> DAILY STOP</div><div class="metric-row"><strong>-$450.00</strong></div><footer><span>STOP LIMIT</span><b>-$450.00</b></footer><div class="thin-progress"><span></span></div></article>
+        <article class="metric blue panel"><div class="metric-title"><span class="round">◇</span> RISK REMAINING</div><div class="metric-row"><strong>$450.00</strong></div><footer><span>OUT OF $450.00</span></footer><div class="thin-progress"><span></span></div></article>
+      </section>
+
+      <section class="summary panel"><div class="metric-title">▣ &nbsp; TODAY'S SUMMARY</div><div class="summary-grid"><div><span>TRADES</span><b>2</b></div><div><span>WIN RATE</span><b>100%</b></div><div><span>BEST TRADE</span><b>+$420.00</b></div><div><span>WORST TRADE</span><b>+$110.00</b></div></div></section>
+
+      <nav class="bottom-nav" aria-label="Primary navigation">
+        <button class="active" data-tab="Mission"><span>🚀</span>MISSION</button><button data-tab="Journal"><span>▤</span>JOURNAL</button><button class="trade" data-tab="Trade"><span>⌾</span>TRADE</button><button data-tab="Analytics"><span>▥</span>ANALYTICS</button><button data-tab="Settings"><span>⚙</span>SETTINGS</button>
+      </nav>
+    </main>
+    <div class="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
